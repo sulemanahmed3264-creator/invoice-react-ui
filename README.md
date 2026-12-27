@@ -1,16 +1,105 @@
-# React + Vite
+# Invoice Management System — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Invoice Management System frontend built with React and Vite. It provides an interface for managing customer invoices and connecting with the backend API.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- JavaScript
+- CSS
+- Vite
+- React Router DOM
+- Fetch API
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- User login interface
+- Invoice dashboard
+- Invoice summary cards
+- Search invoices
+- Filter invoices
+- Sort invoices
+- Create new invoices
+- View invoice details
+- Edit existing invoices
+- Delete invoices
+- Mark invoices as Paid
+- Display Unpaid and Overdue statuses
+- Print and download invoices as PDF
+- Backend API integration
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+invoice-react-ui/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── pages/
+│   │   ├── Login.jsx
+│   │   ├── Invoices.jsx
+│   │   ├── AddInvoice.jsx
+│   │   ├── ViewInvoice.jsx
+│   │   └── EditInvoice.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/sulemanahmed3264-creator/invoice-react-ui.git
+```
+
+Navigate into the project:
+
+```bash
+cd invoice-react-ui
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+## Run the Application
+
+Start the frontend development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal. By default:
+
+```text
+http://localhost:5173
+```
+
+## Backend Connection
+
+The frontend communicates with the Invoice Management System backend API.
+
+Make sure the backend server is running at:
+
+```text
+http://localhost:5000
+```
+
+Start the backend separately before using the application.
+
+## Author
+
+Suleman Ahmed
+
+## Project
+
+Invoice Management System
